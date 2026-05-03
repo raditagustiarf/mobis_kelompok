@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">mobisuts_2411500078</string>
+    <string name="nav_open">Buka Menu</string>
+    <string name="nav_close">Tutup Menu</string>
 </resources>
